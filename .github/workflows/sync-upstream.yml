@@ -1,0 +1,24 @@
+name: Sync upstream
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: [main, gh-pages]
+    steps:
+      # Fast-forwards or merges from the parent repo. Fails on conflicts, never force-pushes.
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/merge-upstream" -f branch="$BRANCH"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ matrix.branch }}

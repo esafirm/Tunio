@@ -31,6 +31,18 @@ Tunio works with VST3 plugins. On a Mac with an Apple chip, plugins made only fo
 
 To remove Tunio, open it from Applications and choose **Tunio > Remove Tunio…** in the menu bar. Your songs stay.
 
+### Android
+
+Tunio runs on phones, tablets and Chromebooks with Android 8 or newer. This is the first Android version and it hasn't been tested on real devices yet, so please report problems under [Issues](https://github.com/TFBCode/Tunio/issues).
+
+1. On your device, download **[Tunio for Android](https://github.com/TFBCode/Tunio/releases/download/android-1.16.2/Tunio-1.16.2.apk)**.
+2. Open it. If Android asks, allow your browser to install apps.
+3. Press **Install**, then open Tunio.
+
+VST plugins don't exist on Android, so they are left out.
+
+To remove Tunio, hold its icon and choose **Uninstall**. On Android 11 or newer your songs stay in the folder Documents/Tunio. On older versions they are deleted too, so share them somewhere else first.
+
 ## Updates
 
-New versions are published under Releases on this page. Tunio's launcher installs them by itself, so you only need to download Tunio once.
+New versions are published under Releases on this page. On Windows and Mac, Tunio's launcher installs them by itself, so you only need to download Tunio once. On Android, download the new version here and install it over the old one: your songs stay.

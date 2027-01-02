@@ -33,9 +33,9 @@ To remove Tunio, open it from Applications and choose **Tunio > Remove Tunio…*
 
 ### Android
 
-Tunio runs on phones, tablets and Chromebooks with Android 8 or newer. This is the first Android version and it hasn't been tested on real devices yet, so please report problems under [Issues](https://github.com/TFBCode/Tunio/issues).
+Tunio runs on phones, tablets and Chromebooks with Android 8 or newer. The Android version is new and has only been tested on a simulated phone, not on real devices yet, so please report problems under [Issues](https://github.com/TFBCode/Tunio/issues).
 
-1. On your device, download **[Tunio for Android](https://github.com/TFBCode/Tunio/releases/download/android-1.16.2/Tunio-1.16.2.apk)**.
+1. On your device, download **[Tunio for Android](https://github.com/TFBCode/Tunio/releases/download/android-1.17.0/Tunio-1.17.0.apk)**.
 2. Open it. If Android asks, allow your browser to install apps.
 3. Press **Install**, then open Tunio.
 
